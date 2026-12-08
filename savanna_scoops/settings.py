@@ -12,7 +12,7 @@ VERCEL_BRANCH_URL = config('VERCEL_BRANCH_URL', default='').strip()
 VERCEL_PROJECT_PRODUCTION_URL = config('VERCEL_PROJECT_PRODUCTION_URL', default='').strip()
 APP_BASE_URL = config('APP_BASE_URL', default='').strip().rstrip('/')
 
-ALLOWED_HOSTS = [host.strip() for host in config('ALLOWED_HOSTS', default='localhost,127.0.0.1').split(',') if host.strip()]
+ALLOWED_HOSTS = [host.strip() for host in config('ALLOWED_HOSTS', default='localhost,127.0.0.1,lienable-fonda-apprehensively.ngrok-free.dev,.ngrok-free.dev').split(',') if host.strip()]
 for configured_url in (
     VERCEL_URL,
     VERCEL_BRANCH_URL,
